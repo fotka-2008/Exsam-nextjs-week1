@@ -1,0 +1,23 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/login/page": "app/admin/login/page.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js",
+  "/(public)/booking/[sessionId]/page": "app/(public)/booking/[sessionId]/page.js",
+  "/(auth)/register/page": "app/(auth)/register/page.js",
+  "/(public)/movies/page": "app/(public)/movies/page.js",
+  "/(public)/page": "app/(public)/page.js",
+  "/(public)/new/page": "app/(public)/new/page.js",
+  "/(public)/popular/page": "app/(public)/popular/page.js",
+  "/(public)/cinemas/page": "app/(public)/cinemas/page.js",
+  "/(public)/schedule/page": "app/(public)/schedule/page.js",
+  "/(public)/movies/[id]/page": "app/(public)/movies/[id]/page.js",
+  "/(public)/booking/confirmation/[id]/page": "app/(public)/booking/confirmation/[id]/page.js",
+  "/admin/(protected)/cinemas/page": "app/admin/(protected)/cinemas/page.js",
+  "/admin/(protected)/users/page": "app/admin/(protected)/users/page.js",
+  "/admin/(protected)/movies/page": "app/admin/(protected)/movies/page.js",
+  "/admin/(protected)/sessions/page": "app/admin/(protected)/sessions/page.js",
+  "/admin/(protected)/bookings/page": "app/admin/(protected)/bookings/page.js",
+  "/admin/(protected)/page": "app/admin/(protected)/page.js",
+  "/(user)/profile/page": "app/(user)/profile/page.js",
+  "/(user)/profile/bookings/page": "app/(user)/profile/bookings/page.js"
+}

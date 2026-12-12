@@ -1,0 +1,23 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/admin/login/page": "/admin/login",
+  "/(auth)/login/page": "/login",
+  "/(public)/booking/[sessionId]/page": "/booking/[sessionId]",
+  "/(auth)/register/page": "/register",
+  "/(public)/movies/page": "/movies",
+  "/(public)/page": "/",
+  "/(public)/new/page": "/new",
+  "/(public)/popular/page": "/popular",
+  "/(public)/cinemas/page": "/cinemas",
+  "/(public)/schedule/page": "/schedule",
+  "/(public)/movies/[id]/page": "/movies/[id]",
+  "/(public)/booking/confirmation/[id]/page": "/booking/confirmation/[id]",
+  "/admin/(protected)/cinemas/page": "/admin/cinemas",
+  "/admin/(protected)/users/page": "/admin/users",
+  "/admin/(protected)/movies/page": "/admin/movies",
+  "/admin/(protected)/sessions/page": "/admin/sessions",
+  "/admin/(protected)/bookings/page": "/admin/bookings",
+  "/admin/(protected)/page": "/admin",
+  "/(user)/profile/page": "/profile",
+  "/(user)/profile/bookings/page": "/profile/bookings"
+}

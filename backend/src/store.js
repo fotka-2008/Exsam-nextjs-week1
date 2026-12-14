@@ -36,7 +36,7 @@ export async function loadNotes() {
 }
 
 export const saveNotes = (notes) =>
-  writeFile(NOTES_FILE, JSON.stringify(notes, null, 2), 'utf8');
+  writeFile(NOTES_FILE, JSON.stringify(notes, null, 2), 'utf8');  
 
 async function writeAtomicJson(targetPath, data) {
   await ensureStorageDirectories();
